@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="600" src="https://raw.githubusercontent.com/KaminoontY/KaminoontY/main/skills-map.png" alt="Python. ИИ-агенты — LangChain, LangGraph, RAG. Машинное обучение — scikit-learn, PyTorch. Анализ данных — SQL, pandas, Tableau." />
+  <img width="1000" src="https://raw.githubusercontent.com/KaminoontY/KaminoontY/main/skills-map.png" alt="Python. ИИ-агенты — LangChain, LangGraph, RAG. Машинное обучение — scikit-learn, PyTorch. Анализ данных — SQL, pandas, Tableau." />
 </p>
 
 ### <p align="center">Привет, меня зовут Иван! 👋</p>
